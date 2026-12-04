@@ -32,7 +32,7 @@
     "@libsql/client": "^0.17.4",
     "@tailwindcss/postcss": "^4.3.1",
     "@vercel/analytics": "^2.0.1",
-    "drizzle-orm": "^0.45.2",
+    "drizzle-orm": "^0.45.4",
     "gsap": "^3.15.0",
     "html-to-image": "1.11.13",
     "jspdf": "^4.2.1",
