@@ -29,6 +29,7 @@ const OG_LOCALES: Record<Locale, string> = {
   ar: "ar_AR",
   fr: "fr_FR",
   it: "it_IT",
+  vi: "vi_VN",
 };
 
 export function getAlternates(path: string, currentLang: string) {

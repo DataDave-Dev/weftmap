@@ -1,0 +1,323 @@
+{
+  "title": "Weftmap",
+  "badge": "Mã nguồn mở · Đa ngôn ngữ",
+  "hero": "Hiểu mọi đoạn mã trong nháy mắt.",
+  "tagline": "Dán mã và nhận đồ thị lời gọi tương tác. Hỗ trợ nhiều ngôn ngữ nhờ Tree-sitter.",
+  "getStarted": "Bắt đầu",
+  "learnMore": "Tìm hiểu thêm",
+  "supports": "Hỗ trợ",
+  "moreLanguagesSoon": "Sắp có thêm ngôn ngữ",
+  "howTitle": "Cách hoạt động",
+  "steps": [
+    {
+      "title": "Dán mã của bạn",
+      "desc": "Chọn một ngôn ngữ rồi dán đoạn mã — không cần thiết lập, không cần tải lên."
+    },
+    {
+      "title": "Tree-sitter phân tích mã",
+      "desc": "Tree-sitter nhanh chóng dựng cây cú pháp thực sự trên máy chủ mà không phụ thuộc vào ngôn ngữ lập trình."
+    },
+    {
+      "title": "Khám phá đồ thị lời gọi",
+      "desc": "Di chuyển, thu phóng và theo dõi cách các hàm gọi lẫn nhau."
+    }
+  ],
+  "featuresTitle": "Giúp bạn đọc hiểu mã",
+  "features": [
+    {
+      "title": "Đa ngôn ngữ",
+      "desc": "Một bộ máy phân tích cho nhiều ngôn ngữ, sử dụng Tree-sitter."
+    },
+    {
+      "title": "Sơ đồ tương tác",
+      "desc": "Di chuyển, thu phóng và khám phá đồ thị lời gọi trong mã của bạn."
+    },
+    {
+      "title": "Có thể mở rộng",
+      "desc": "Thêm một ngôn ngữ mới chỉ với vài dòng mã. Được thiết kế để mở rộng."
+    },
+    {
+      "title": "Phân tích chính xác",
+      "desc": "Sử dụng cây cú pháp từ Tree-sitter thay cho biểu thức chính quy dễ sai sót."
+    },
+    {
+      "title": "Không cần thiết lập",
+      "desc": "Dán một đoạn mã để xem dưới dạng sơ đồ. Không cần cài đặt gì."
+    },
+    {
+      "title": "Mã nguồn mở",
+      "desc": "Miễn phí, sử dụng giấy phép MIT và do cộng đồng phát triển."
+    }
+  ],
+  "license": "Giấy phép",
+  "contribute": "Đóng góp",
+  "footerProduct": "Sản phẩm",
+  "footerResources": "Tài nguyên",
+  "footerNote": "Mã nguồn mở, được xây dựng để mở rộng.",
+  "documentation": "Tài liệu",
+  "previous": "Trước",
+  "next": "Tiếp",
+  "appTitle": "Dùng thử ngay",
+  "languageLabel": "Ngôn ngữ",
+  "analyze": "Phân tích",
+  "analyzing": "Đang phân tích…",
+  "inputPlaceholder": "Dán mã của bạn vào đây…",
+  "diagramPlaceholder": "Sơ đồ sẽ xuất hiện ở đây.",
+  "noFunctions": "Không tìm thấy hàm nào trong mã.",
+  "noTables": "Không tìm thấy bảng nào trong SQL.",
+  "comingSoon": "Giao diện mới sắp ra mắt.",
+  "snippetTab": "Đoạn mã",
+  "projectTab": "Dự án",
+  "uploadFolder": "Tải thư mục lên",
+  "projectHint": "Chọn một thư mục — các tệp trong đó sẽ được biểu diễn trong một đồ thị chung cho dự án.",
+  "showcaseTitle": "Xem cách hoạt động",
+  "showcaseCallTitle": "Đồ thị lời gọi",
+  "showcaseCallDesc": "Các hàm trở thành nút và các lời gọi trở thành mũi tên — được truy vết qua nhiều tệp.",
+  "showcaseSchemaTitle": "Lược đồ SQL",
+  "showcaseSchemaDesc": "Các bảng trở thành thực thể, còn khóa ngoại trở thành các mối quan hệ kèm bản số.",
+  "languagesTitle": "Ngôn ngữ",
+  "languagesSubtitle": "Bảy ngôn ngữ hiện có — sáu tạo đồ thị lời gọi, SQL tạo sơ đồ ER.",
+  "languageRows": [
+    {
+      "name": "Python",
+      "kind": "Đồ thị lời gọi",
+      "detail": "Hàm, lớp, import, kế thừa"
+    },
+    {
+      "name": "JavaScript",
+      "kind": "Đồ thị lời gọi",
+      "detail": "Hàm, hàm mũi tên, lớp, import ES"
+    },
+    {
+      "name": "TypeScript",
+      "kind": "Đồ thị lời gọi",
+      "detail": "Như JS, với ngữ pháp có kiểu"
+    },
+    {
+      "name": "Go",
+      "kind": "Đồ thị lời gọi",
+      "detail": "Hàm và phương thức (không có lớp)"
+    },
+    {
+      "name": "Rust",
+      "kind": "Đồ thị lời gọi",
+      "detail": "Hàm và lời gọi"
+    },
+    {
+      "name": "Java",
+      "kind": "Đồ thị lời gọi",
+      "detail": "Phương thức và lớp"
+    },
+    {
+      "name": "SQL",
+      "kind": "Sơ đồ ER",
+      "detail": "Bảng, cột, PK/FK, quan hệ"
+    }
+  ],
+  "useCasesTitle": "Ứng dụng thực tế",
+  "useCases": [
+    {
+      "title": "Làm quen với mã nguồn của dự án mới",
+      "desc": "Nắm được tổng quan trước khi đọc từng dòng."
+    },
+    {
+      "title": "Xem xét thay đổi nhanh hơn",
+      "desc": "Xem một hàm kết nối ra sao trước khi phê duyệt PR."
+    },
+    {
+      "title": "Giảng dạy và viết tài liệu",
+      "desc": "Biến mã thành sơ đồ để giải thích và viết tài liệu."
+    },
+    {
+      "title": "Khám phá mã nguồn chưa quen thuộc",
+      "desc": "Dán một đoạn mã hoặc nội dung tệp rồi lần theo luồng thực thi."
+    }
+  ],
+  "faqTitle": "Câu hỏi thường gặp",
+  "faqs": [
+    {
+      "q": "Mã của tôi có rời khỏi máy không?",
+      "a": "Mã được gửi đến máy chủ để phân tích bằng Tree-sitter rồi bị xóa — không có gì được lưu lại."
+    },
+    {
+      "q": "Có giới hạn kích thước không?",
+      "a": "Tối đa 2 MB và 400 tệp cho mỗi lần phân tích."
+    },
+    {
+      "q": "Những ngôn ngữ nào được hỗ trợ?",
+      "a": "Python, JavaScript, TypeScript, Go, Rust và SQL — sẽ có thêm ngôn ngữ trong tương lai."
+    },
+    {
+      "q": "Có miễn phí và là mã nguồn mở không?",
+      "a": "Có, được cấp phép MIT. Chúng tôi hoan nghênh các đóng góp — đặc biệt là ngôn ngữ mới."
+    }
+  ],
+  "ctaTitle": "Tạo sơ đồ cho mã nguồn ngay",
+  "ctaDesc": "Dán một đoạn mã và nhận sơ đồ tương tác trong vài giây.",
+  "ctaOssTitle": "Mã nguồn mở · MIT",
+  "ctaOssDesc": "Được xây dựng để mở rộng. Hãy đánh dấu sao hoặc chọn một issue phù hợp cho người mới đóng góp.",
+  "ctaStar": "Gắn sao trên GitHub",
+  "ctaContribute": "Issue phù hợp cho người mới đóng góp",
+  "notFoundTitle": "Trang này bị lạc trong đồ thị",
+  "notFoundDesc": "Liên kết có thể bị hỏng hoặc trang đã được chuyển đi. Hãy quay lại đúng hướng.",
+  "notFoundHome": "Về trang chủ",
+  "notFoundApp": "Mở ứng dụng",
+  "aria": {
+    "sections": "Các mục",
+    "selectLanguage": "Chọn ngôn ngữ",
+    "menu": "Trình đơn",
+    "docs": "Tài liệu",
+    "resizePanels": "Thay đổi kích thước các khung",
+    "githubRepository": "Kho lưu trữ GitHub"
+  },
+  "auth": {
+    "signIn": "Đăng nhập",
+    "signOut": "Đăng xuất",
+    "myGraphs": "Đồ thị của tôi",
+    "save": "Lưu đồ thị",
+    "saved": "Đã lưu ✓",
+    "signInToSave": "Đăng nhập để lưu",
+    "graphsTitle": "Đồ thị của tôi",
+    "graphsEmpty": "Bạn chưa lưu đồ thị nào.",
+    "graphsSignIn": "Đăng nhập để xem các đồ thị đã lưu.",
+    "open": "Mở",
+    "delete": "Xóa",
+    "testimonialsTitle": "Người dùng nói gì về Weftmap",
+    "testimonialsSubtitle": "Trải nghiệm của những người sử dụng Weftmap.",
+    "testimonialPlaceholder": "Chia sẻ trải nghiệm sử dụng Weftmap…",
+    "testimonialSubmit": "Đăng",
+    "testimonialSignIn": "Đăng nhập để chia sẻ trải nghiệm.",
+    "testimonialsEmpty": "Hãy là người đầu tiên chia sẻ trải nghiệm.",
+    "testimonialThanks": "Cảm ơn bạn đã chia sẻ!",
+    "testimonialRatingLabel": "Đánh giá của bạn",
+    "testimonialSearch": "Tìm kiếm trải nghiệm…",
+    "testimonialSort": "Sắp xếp",
+    "testimonialSortNewest": "Mới nhất",
+    "testimonialSortOldest": "Cũ nhất",
+    "testimonialSortTop": "Được đánh giá cao nhất",
+    "testimonialFilterRating": "Đánh giá",
+    "testimonialAllRatings": "Tất cả",
+    "testimonialLoadMore": "Tải thêm",
+    "testimonialNoResults": "Không có trải nghiệm nào khớp với bộ lọc."
+  },
+  "seo": {
+    "home": {
+      "title": "Tạo đồ thị lời gọi cho Python, Go, Rust và SQL",
+      "description": "Dán mã nguồn và nhận đồ thị lời gọi tương tác trong vài giây. Python, JavaScript, TypeScript, Go, Rust, Java và SQL. Miễn phí và mã nguồn mở."
+    },
+    "app": {
+      "title": "Dán mã, nhận đồ thị lời gọi",
+      "description": "Dán một đoạn mã hoặc tải thư mục lên, chọn ngôn ngữ rồi nhận đồ thị lời gọi tương tác để di chuyển, thu phóng và xuất. Không cần đăng ký, không lưu dữ liệu."
+    },
+    "graphs": {
+      "title": "Đồ thị đã lưu của tôi",
+      "description": "Các đồ thị lời gọi và sơ đồ cấu trúc SQL đã lưu, sẵn sàng để mở lại, chia sẻ hoặc xuất bất cứ khi nào bạn cần. Đăng nhập bằng GitHub để lưu kết quả phân tích."
+    },
+    "docs.introduction": {
+      "title": "Giới thiệu",
+      "description": "Weftmap là gì, giải quyết vấn đề nào và cách backend Tree-sitter có thể mở rộng giúp phân tích đồ thị lời gọi trên nhiều ngôn ngữ cùng lúc."
+    },
+    "docs.getting-started": {
+      "title": "Bắt đầu",
+      "description": "Chạy Weftmap cục bộ hoặc dùng trên trình duyệt: dán một đoạn mã, chọn ngôn ngữ và đọc đồ thị lời gọi đầu tiên trong chưa đầy một phút. Hướng dẫn từng bước."
+    },
+    "docs.reading-the-diagram": {
+      "title": "Đọc sơ đồ",
+      "description": "Cách đọc đồ thị lời gọi của Weftmap: ý nghĩa của các nút và mũi tên, lý do loại bỏ lời gọi thư viện và cách bố cục dagre sắp xếp các hàm."
+    },
+    "docs.languages": {
+      "title": "Các ngôn ngữ được hỗ trợ",
+      "description": "Mọi ngôn ngữ Weftmap phân tích hiện nay — Python, JavaScript, TypeScript, Go, Rust, Java và SQL — cùng những gì mỗi bộ phân tích trích xuất từ mã của bạn."
+    },
+    "docs.how-it-works": {
+      "title": "Cách hoạt động",
+      "description": "Bên trong quy trình: kiểm tra đầu vào, phân tích cú pháp bằng Tree-sitter WASM, duyệt cây cú pháp và đồ thị nút-cạnh đã chuẩn hóa được gửi đến React Flow."
+    },
+    "docs.api": {
+      "title": "Tài liệu tham chiếu API",
+      "description": "Endpoint POST /api/analyze: cấu trúc yêu cầu, các giá trị ngôn ngữ được hỗ trợ, JSON đồ thị trả về, giới hạn kích thước và các lỗi có thể nhận được."
+    },
+    "docs.adding-a-language": {
+      "title": "Thêm ngôn ngữ",
+      "description": "Thêm một ngôn ngữ mới vào Weftmap với một LangSpec và hai truy vấn Tree-sitter. Hướng dẫn đầy đủ từ WASM của ngữ pháp đến đồ thị lời gọi hoạt động."
+    },
+    "docs.faq": {
+      "title": "Câu hỏi thường gặp",
+      "description": "Mã của bạn có rời khỏi máy không, giới hạn kích thước là bao nhiêu, những ngôn ngữ nào được hỗ trợ và Weftmap được cấp phép ra sao. Câu trả lời ngắn gọn."
+    },
+    "landing.python": {
+      "title": "Công cụ tạo đồ thị lời gọi Python",
+      "description": "Dán mã Python và xem hàm nào gọi hàm nào dưới dạng sơ đồ tương tác. Xử lý lớp, import và kế thừa. Miễn phí, không cần cài đặt."
+    },
+    "landing.javascript": {
+      "title": "Công cụ tạo đồ thị lời gọi JavaScript",
+      "description": "Biến JavaScript thành đồ thị lời gọi tương tác. Khai báo hàm, hàm mũi tên, lớp và import ES được phân tích ngay trên trình duyệt. Dùng miễn phí."
+    },
+    "landing.typescript": {
+      "title": "Công cụ tạo đồ thị lời gọi TypeScript",
+      "description": "Biểu diễn luồng gọi trong tệp TypeScript bất kỳ bằng sơ đồ tương tác. Dùng ngữ pháp có kiểu nên generic và interface được phân tích chính xác. Miễn phí."
+    },
+    "landing.go": {
+      "title": "Công cụ tạo đồ thị lời gọi Go",
+      "description": "Dán mã nguồn Go và nhận sơ đồ cho biết hàm và phương thức nào gọi nhau. Các lời gọi thư viện chuẩn được loại bỏ để đồ thị dễ đọc."
+    },
+    "landing.rust": {
+      "title": "Công cụ tạo đồ thị lời gọi Rust",
+      "description": "Xem các hàm Rust gọi nhau ra sao trong sơ đồ tương tác. Dán một module hoặc cả tệp rồi lần theo luồng ngay trên trình duyệt."
+    },
+    "landing.java": {
+      "title": "Công cụ tạo đồ thị lời gọi Java",
+      "description": "Dán mã Java và nhận đồ thị lời gọi tương tác của các phương thức và lớp. Hữu ích khi xem xét một dịch vụ chưa quen trước khi đọc kỹ."
+    },
+    "landing.sql": {
+      "title": "Công cụ tạo sơ đồ cơ sở dữ liệu SQL",
+      "description": "Dán DDL SQL và nhận sơ đồ thực thể–quan hệ: bảng là nút, khóa ngoại là cạnh. Đọc lược đồ chưa quen mà không cần mở cơ sở dữ liệu."
+    }
+  },
+  "landing": {
+    "exampleHeading": "Ví dụ",
+    "showsHeading": "Đồ thị hiển thị gì",
+    "ctaTitle": "Thử với mã của bạn ngay",
+    "ctaDesc": "Dán nội dung tệp, chọn ngôn ngữ rồi nhấn Phân tích. Không có gì được lưu lại.",
+    "ctaButton": "Mở trình soạn thảo",
+    "docsReadDiagram": "Cách đọc sơ đồ",
+    "docsLanguages": "Tất cả ngôn ngữ được hỗ trợ",
+    "pages": {
+      "python": {
+        "h1": "Công cụ tạo đồ thị lời gọi Python",
+        "intro": "Dán một tệp Python và Weftmap vẽ ra hàm nào gọi hàm nào. Hữu ích khi bạn tiếp nhận một module không có docstring và cần nắm cấu trúc trước khi đọc từ đầu đến cuối.",
+        "shows": "Bộ phân tích Python nhận diện hàm, lớp, import và kế thừa, nên lớp con xuất hiện kết nối với lớp cơ sở mà nó kế thừa. Các lời gọi vào thư viện chuẩn và gói bên thứ ba được bỏ qua — chúng sẽ làm đồ thị rối mà không cho biết thêm điều gì về mã của bạn."
+      },
+      "javascript": {
+        "h1": "Công cụ tạo đồ thị lời gọi JavaScript",
+        "intro": "Dán một tệp JavaScript và nhận sơ đồ luồng gọi. Hữu ích cho module tiện ích đã phát triển suốt ba năm mà giờ không ai chắc phần nào còn được sử dụng.",
+        "shows": "Khai báo hàm, hàm mũi tên và phương thức lớp đều trở thành nút, còn import ES liên kết các tệp nguồn. Callback được truyền trực tiếp được liên kết với hàm được tham chiếu, nên cả handler nối qua event emitter vẫn hiện đúng kết nối."
+      },
+      "typescript": {
+        "h1": "Công cụ tạo đồ thị lời gọi TypeScript",
+        "intro": "Xem cấu trúc lời gọi của bất kỳ tệp TypeScript nào mà không cần thiết lập language server. Dán mã, chọn TypeScript và đọc sơ đồ.",
+        "shows": "Weftmap phân tích TypeScript bằng ngữ pháp riêng thay vì xóa kiểu trước, nên generic, interface và chú thích kiểu không làm hỏng quá trình phân tích. Kết quả là đồ thị lời gọi giống bộ phân tích JavaScript, ngay cả với mã khiến bộ phân tích JS thuần gặp lỗi."
+      },
+      "go": {
+        "h1": "Công cụ tạo đồ thị lời gọi Go",
+        "intro": "Dán mã nguồn Go và xem hàm, phương thức nào gọi nhau. Một cách nhanh chóng để nắm tổng quan về gói bạn sắp chỉnh sửa.",
+        "shows": "Go không có lớp, nên đồ thị ít phân tầng hơn đồ thị tương ứng của Python hoặc Java: hàm và phương thức là các nút, lời gọi là mũi tên. Thông tin receiver được giữ lại cùng phương thức, giúp bạn thấy rõ phương thức thuộc kiểu nào. Các lời gọi thư viện chuẩn được loại bỏ."
+      },
+      "rust": {
+        "h1": "Công cụ tạo đồ thị lời gọi Rust",
+        "intro": "Lần theo cách các hàm trong module Rust gọi nhau mà không cần chờ cargo check hoàn tất. Dán một tệp và sơ đồ sẽ xuất hiện.",
+        "shows": "Các hàm tự do và lời gọi của chúng tạo thành đồ thị. Vì quá trình phân tích chỉ dựa trên cú pháp, mã không cần biên dịch thành công — bạn có thể đưa cho Weftmap một module đang refactor, khi borrow checker vẫn còn báo lỗi, mà vẫn nhận được bức tranh dễ đọc."
+      },
+      "java": {
+        "h1": "Công cụ tạo đồ thị lời gọi Java",
+        "intro": "Dán một lớp Java và nhận sơ đồ cho biết các phương thức gọi nhau thế nào. Được thiết kế cho lúc bạn mở một dịch vụ chưa quen và muốn thấy cấu trúc trước khi đi vào chi tiết.",
+        "shows": "Các phương thức trở thành nút và được nhóm theo lớp, nên sơ đồ phản ánh cấu trúc bạn thấy trong tệp. Lời gọi đến JDK và thư viện được bỏ qua, chỉ giữ lại các đường đi thuộc mã bạn đã dán."
+      },
+      "sql": {
+        "h1": "Công cụ tạo sơ đồ cơ sở dữ liệu SQL",
+        "intro": "Dán DDL SQL và nhận sơ đồ thực thể–quan hệ. Không cần chuỗi kết nối hay client, cũng không cần quyền đọc dữ liệu — chỉ cần các câu lệnh CREATE TABLE.",
+        "shows": "Đây là ngôn ngữ duy nhất Weftmap không vẽ đồ thị lời gọi. Các bảng trở thành nút chứa cột, khóa chính và khóa ngoại được đánh dấu, còn mỗi khóa ngoại trở thành mũi tên đến bảng được tham chiếu, được ghi rõ kiểu quan hệ."
+      }
+    }
+  }
+}
